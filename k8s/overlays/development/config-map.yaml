@@ -4,7 +4,9 @@ data:
     [
       "https://i.imgflip.com/7jqevq.jpg",
       "https://i.imgflip.com/7jqekl.jpg",
-      "https://i.imgflip.com/7jmwjs.jpg"
+      "https://i.imgflip.com/7jmwjs.jpg",
+      "https://i.programmerhumor.io/2026/01/f6b7b32a0ba292790bfe1bf1cae9aaaae1df458a083defd09e0a748c6d89b9e9.png",
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCtOYDnMxZH4R9SmiTBmNocllmUbTs8cGbjwKj1S3P3aXmnbZpOnsAxg&s=10"
     ]
 kind: ConfigMap
 metadata:
